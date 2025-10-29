@@ -1,0 +1,2 @@
+# intan-fortofolio
+tugas uts
